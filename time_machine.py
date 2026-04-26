@@ -8,7 +8,7 @@ from datetime import datetime, timedelta
 st.set_page_config(page_title="💸 股市时光机 - 扎心模拟器", layout="centered")
 
 st.markdown("<h1 style='text-align: center; color: #FF4B4B;'>💸 股市时光机：如果当初...</h1>", unsafe_allow_html=True)
-st.markdown("<p style='text-align: center;'>一个专门用来扎心和发朋友圈的装逼神器</p>", unsafe_allow_html=True)
+
 st.divider()
 
 # --- 侧边栏：参数输入 ---
